@@ -56,6 +56,21 @@
   li:last-child{margin-bottom:0}
   .note{color:var(--muted); font-size:.9rem}
   footer{margin-top:30px; text-align:center; color:var(--muted); font-size:.8rem}
+  a{color:#8FB2FF}
+  .jump{display:block; text-align:center; margin-top:16px; font-size:.95rem}
+  figure{margin:14px 0 4px}
+  figure img{
+    display:block; width:100%; max-width:300px; height:auto; margin:0 auto;
+    border-radius:16px; border:1px solid var(--border);
+  }
+  figcaption{color:var(--muted); font-size:.85rem; text-align:center; margin-top:8px}
+  .warn{
+    border-left:3px solid #FFC531; background:rgba(255,197,49,.08);
+    border-radius:8px; padding:12px 14px; margin-top:14px; font-size:.92rem;
+  }
+  .warn strong{color:#FFD66B}
+  section p{margin:0 0 10px}
+  section p:last-child{margin-bottom:0}
 </style>
 </head>
 <body>
@@ -70,12 +85,13 @@
     Descargar para Android
   </a>
   <span class="size">Android 8.0 o superior</span>
+  <a class="jump" href="#actualizar">¿Ya tenés la app? Cómo actualizar</a>
 
   <section>
     <h2>Al instalar</h2>
     <ol>
       <li>Android va a avisarte que la <strong>fuente es desconocida</strong>. Es normal: la app no se distribuye por Play Store. Permitilo para la aplicación desde la que abriste este link.</li>
-      <li>Antes de instalar, el teléfono muestra <strong>“Analizando…”</strong> unos 10 segundos. Esperá a que termine.</li>
+      <li>Antes de instalar, el teléfono muestra <strong>“Analizando…”</strong> unos 10 segundos. Esperá a que termine. Si aparece un aviso de Google Play Protect, mirá <a href="#play-protect">qué hacer</a>.</li>
       <li>Listo. <strong>Una sola vez</strong>: de ahí en adelante la app te avisa sola cuando hay una versión nueva.</li>
     </ol>
   </section>
@@ -83,6 +99,37 @@
   <p class="note" style="text-align:center;margin-top:22px">
     Si ya tenés la app instalada, no hace falta descargarla de nuevo.
   </p>
+
+  <section id="actualizar">
+    <h2>Cómo actualizar</h2>
+    <ol>
+      <li>Abrí Photo Framer con conexión a internet. Cuando hay una versión nueva aparece <strong>“Nueva versión disponible”</strong>: tocá <strong>Actualizar ahora</strong>. También podés buscarla desde el menú <strong>☰ → Actualizaciones</strong>.</li>
+      <li>Esperá a que termine la descarga.</li>
+      <li>La primera vez aparece <strong>“Permiso necesario”</strong>: tocá <strong>Abrir ajustes</strong>, activá el permiso para instalar apps desde Photo Framer y volvé a la app.</li>
+      <li>Android te pide confirmar la actualización: tocá <strong>Actualizar</strong>.</li>
+      <li>Si Google Play Protect muestra un aviso, seguí los pasos de <a href="#play-protect">la sección siguiente</a>.</li>
+      <li>Listo: la app se abre actualizada. Tus plantillas y tu configuración se mantienen.</li>
+    </ol>
+  </section>
+
+  <section id="play-protect">
+    <h2>Si aparece “Se bloqueó la app dañina”</h2>
+    <p>Al instalar una versión nueva, Google Play Protect puede mostrar este aviso. Tocá <strong>Instalar de todas formas</strong>, no “Entendido”.</p>
+    <figure>
+      <img src="guia-play-protect.png?v=1" width="620" height="948"
+           alt="Aviso de Google Play Protect “Se bloqueó la app dañina”, con la opción Instalar de todas formas resaltada">
+      <figcaption>Tocá la opción resaltada: “Instalar de todas formas”.</figcaption>
+    </figure>
+    <div class="warn">
+      <strong>Hacelo solo con Photo Framer:</strong> cuando el aviso aparece al actualizar desde la propia app o al instalarla desde esta página. Si te aparece con un archivo que te pasaron por otro lado, no lo instales.
+    </div>
+  </section>
+
+  <section>
+    <h2>¿Por qué aparece ese aviso?</h2>
+    <p>Photo Framer se distribuye fuera de Play Store. Cada versión nueva es un archivo que Google todavía no conoce, y como la app instala sus propias actualizaciones, el análisis automático puede marcarla por precaución.</p>
+    <p>Es la misma app de siempre: está firmada con la misma clave que las versiones anteriores, y Android no permitiría instalarla como actualización si la firma fuera otra.</p>
+  </section>
 
   <footer>Uso interno · Photo Framer</footer>
 </main>
