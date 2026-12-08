@@ -1,5 +1,8 @@
 # photo-framer-builds
 
+![Downloads](https://img.shields.io/github/downloads/PedroOsnaghi/photo-framer-builds/total)
+![Latest release downloads](https://img.shields.io/github/downloads/PedroOsnaghi/photo-framer-builds/latest/total)
+
 Release APKs for [Photo Framer](https://github.com/PedroOsnaghi), served to the
 app's own in-app updater.
 
